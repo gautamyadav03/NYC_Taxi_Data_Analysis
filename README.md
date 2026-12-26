@@ -1,5 +1,5 @@
 # NYC Yellow Taxi Data (January 2026)
-<img width="1536" height="846" alt="NYC Taxi" src="https://github.com/user-attachments/assets/0cefcacb-bd43-4e1a-a71f-3c6373ec164a" />
+<img width="1536" height="846" alt="NYC Taxi" src="https://github.com/gautamyadav03/NYC_Taxi_Data_Analysis/blob/main/taxi_image.jpg" />
 
 
 ---
