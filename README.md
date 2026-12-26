@@ -1,5 +1,4 @@
-# Ride-Sharing Demand & Revenue Intelligence  
-### NYC Yellow Taxi Data (Jan 2025)
+# NYC Yellow Taxi Data (January 2026)
 <img width="1536" height="846" alt="NYC Taxi" src="https://github.com/user-attachments/assets/0cefcacb-bd43-4e1a-a71f-3c6373ec164a" />
 
 
@@ -7,16 +6,14 @@
 
 ## 📌 Project Overview
 
-This project analyzes NYC Yellow Taxi trip data to uncover demand patterns, revenue behavior, and simulate a dynamic surge pricing strategy.
+This project analyzes NYC Yellow Taxi trip data to uncover demand patterns, revenue behavior, pricing strategy.
 
 The primary objective was to:
 
 - Perform large-scale data cleaning and feature engineering  
 - Analyze demand and revenue trends using SQL and Python  
 - Identify peak demand periods
-- Simulate a percentile-based surge pricing model  
-- Estimate projected revenue uplift  
-- Build a regression model to predict fare amount  
+- Estimate projected revenue  
 - Deliver business insights through an interactive Power BI dashboard  
 
 ---
@@ -24,7 +21,7 @@ The primary objective was to:
 ## 📊 Dataset
 
 Source: NYC Taxi & Limousine Commission (TLC)  
-Data Used: January 2025 Yellow Taxi Trip Records  
+Data Used: January 2026 Yellow Taxi Trip Records  
 
 Official dataset link:  
 https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page  
@@ -66,42 +63,11 @@ Total records analyzed (after cleaning): ~3.4M+ trips
 ### 📅 Weekend vs Weekday Analysis
 - Weekdays dominate total trip volume and revenue  
 - Minimal difference in average fare and tip percentage  
-
-### 🗺 Geographic Insights
-- Revenue heavily concentrated in Manhattan  
-- Airport-related zones contribute significant per-trip revenue  
-
+ 
 ---
-
-## 🚀 Dynamic Surge Pricing Simulation
-
-A percentile-based surge pricing strategy was implemented:
-
-- < 75th percentile → 1.0x  
-- 75–90th percentile → 1.2x  
-- 90–97th percentile → 1.5x  
-- > 97th percentile → 2.0x  
 
 ### 📊 Results
-
-Projected Revenue Increase: **24.56%**
-
 Revenue uplift was primarily concentrated during peak evening commute hours.
-
----
-
-## 🤖 Fare Prediction Model
-
-Model: Linear Regression  
-Features Used:
-- Trip distance  
-- Trip duration  
-
-Model Performance:
-
-- R² Score: 0.92  
-- Mean Absolute Error: $2.33  
-
 Trip distance was identified as the strongest predictor of fare amount.
 
 ---
