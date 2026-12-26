@@ -111,7 +111,7 @@ Trip distance was identified as the strongest predictor of fare amount.
 A 3-page Power BI dashboard was built to present:
 
 1. NYC Taxi Data Analysis
-   ![Dashboard-1]()
+   ![Dashboard-1](https://github.com/gautamyadav03/NYC_Taxi_Data_Analysis/blob/main/Dashboard/date.png)
 
 2. Location Based Revenue - Intelligence
    ![Dashboard-2](https://github.com/user-attachments/assets/d80013fc-08d1-4921-98c0-cdb123a5afa1)
