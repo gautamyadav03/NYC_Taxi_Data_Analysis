@@ -117,7 +117,7 @@ A 3-page Power BI dashboard was built to present:
    ![Dashboard-2](https://github.com/gautamyadav03/NYC_Taxi_Data_Analysis/blob/main/Dashboard/hour.png)
 
 3. Surge Pricing Impact
-   ![Dashboard-3](https://github.com/user-attachments/assets/7b460a7a-dff8-438c-93c5-56e12a14db6e)
+   ![Dashboard-3](https://github.com/gautamyadav03/NYC_Taxi_Data_Analysis/blob/main/Dashboard/traffic.png)
 
 
 ---
